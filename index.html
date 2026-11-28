@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111512">
+  <meta name="description" content="Demonstração de landing page para um provedor fictício de internet por fibra óptica.">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; form-action 'self'; object-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; frame-src 'none'; media-src 'none'">
+  <title>Sálvia Fibra — Conexão que acompanha você</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <div class="demo-ribbon" role="note">
+    <span class="demo-dot" aria-hidden="true"></span>
+    <span>DEMONSTRAÇÃO • MARCA E SERVIÇOS FICTÍCIOS</span>
+    <span class="ribbon-divider" aria-hidden="true"></span>
+    <span>Conteúdo ilustrativo, sem contratação real</span>
+  </div>
+
+  <header class="site-header" id="topo">
+    <a class="brand" href="#topo" aria-label="Sálvia Fibra — início">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 40 40" role="img" focusable="false">
+          <path d="M6 22.5c6.7-10.2 21.3-10.2 28 0" />
+          <path d="M10 27.5c4.8-6.8 15.2-6.8 20 0" />
+          <path d="M15 32c2.4-3.1 7.6-3.1 10 0" />
+          <circle cx="20" cy="13" r="2.3" />
+        </svg>
+      </span>
+      <span class="brand-word">SÁLVIA<span>FIBRA</span></span>
+    </a>
+
+    <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="main-nav">
+      <span></span><span></span>
+    </button>
+
+    <nav class="main-nav" id="main-nav" aria-label="Navegação principal">
+      <a href="#beneficios">Por que fibra</a>
+      <a href="#planos">Planos</a>
+      <a href="#duvidas">Dúvidas</a>
+    </nav>
+
+    <a class="header-cta" href="#cobertura">
+      Consultar cobertura
+      <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10 5l5 5-5 5" /></svg>
+    </a>
+  </header>
+
+  <main id="conteudo">
+    <section class="hero section-wrap" aria-labelledby="hero-title">
+      <div class="hero-topline">
+        <span><i class="status-pulse" aria-hidden="true"></i> CONEXÃO EM OUTRO NÍVEL</span>
+        <span class="hero-location">FIBRA ÓPTICA <b>·</b> TECNOLOGIA FTTH</span>
+      </div>
+
+      <div class="hero-art" aria-hidden="true">
+        <div class="hero-word">FIBRA</div>
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="orbit orbit-three"></div>
+        <div class="orbit-core">
+          <div class="core-grid"></div>
+          <div class="core-glow"></div>
+          <div class="gateway-device">
+            <div class="device-top"></div>
+            <div class="device-side"></div>
+            <div class="device-front">
+              <span class="device-brand">SÁLVIA</span>
+              <span class="device-leds"><i></i><i></i><i></i><i></i></span>
+              <span class="device-line"></span>
+            </div>
+          </div>
+          <span class="core-star star-a"></span>
+          <span class="core-star star-b"></span>
+          <span class="core-star star-c"></span>
+        </div>
+        <div class="float-chip chip-speed"><span class="chip-icon">↗</span><span><b>MAIS FLUIDEZ</b><small>em cada conexão</small></span></div>
+        <div class="float-chip chip-signal"><span class="signal-icon"><i></i><i></i><i></i></span><span><b>SINAL ESTÁVEL</b><small>do seu jeito</small></span></div>
+        <div class="art-caption">TECNOLOGIA QUE APROXIMA <span>— 01 / 03</span></div>
+      </div>
+
+      <div class="hero-copy" data-reveal>
+        <p class="eyebrow"><span class="eyebrow-line"></span> A INTERNET DA SUA CASA, REIMAGINADA</p>
+        <h1 id="hero-title">Conexão que acompanha <em>seu ritmo.</em></h1>
+        <p class="hero-description">Mais liberdade para trabalhar, estudar, jogar e ficar perto de quem importa. Tudo começa com uma boa conexão.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#cobertura">Descobrir minha cobertura <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="#beneficios">Conheça a experiência <span aria-hidden="true">↓</span></a>
+        </div>
+        <p class="micro-note">* Conceito visual e ofertas demonstrativas. Consulte condições reais com um provedor da sua região.</p>
+      </div>
+
+      <aside class="coverage-card glass-card" id="cobertura" data-reveal aria-labelledby="coverage-title">
+        <div class="card-topline">
+          <span class="mini-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M4 10.5a12 12 0 0 1 16 0M7.5 14a6.8 6.8 0 0 1 9 0M11 17.5a1.6 1.6 0 0 1 2 0M12 20h.01" /></svg>
+          </span>
+          <span class="demo-tag">SIMULAÇÃO</span>
+        </div>
+        <p class="eyebrow card-eyebrow">PRIMEIRO PASSO</p>
+        <h2 id="coverage-title">Sua região está no nosso mapa?</h2>
+        <p class="coverage-intro">Digite o nome do estado e confira a área de cobertura ilustrativa da Sálvia Fibra.</p>
+        <form id="coverage-form" class="coverage-form" novalidate>
+          <label for="state-input">Estado</label>
+          <div class="input-row">
+            <input id="state-input" name="estado" type="text" maxlength="80" autocomplete="off" autocapitalize="words" spellcheck="false" placeholder="Ex.: Pernambuco" aria-describedby="input-help coverage-result" required>
+            <button class="submit-button" type="submit" aria-label="Verificar cobertura">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M12 6l6 6-6 6" /></svg>
+            </button>
+          </div>
+          <p class="input-help" id="input-help">Use o nome completo do estado. Maiúsculas e acentos são aceitos.</p>
+          <div class="coverage-result" id="coverage-result" role="status" aria-live="polite" aria-atomic="true"></div>
+        </form>
+        <div class="card-foot"><span class="tiny-lock" aria-hidden="true">◇</span> Consulta local • nenhum dado é enviado</div>
+      </aside>
+
+      <div class="hero-bottomline" aria-hidden="true">
+        <span>FEITA PARA O DIA A DIA</span>
+        <span class="scroll-cue"><i></i> ROLE PARA EXPLORAR</span>
+        <span>01 — CONEXÃO</span>
+      </div>
+    </section>
+
+    <section class="intro-panel section-wrap" id="beneficios" aria-labelledby="intro-title">
+      <div class="intro-panel-top">
+        <div class="world-note" data-reveal>
+          <span class="world-icon" aria-hidden="true">
+            <svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="11.5"/><path d="M4.8 16h22.4M16 4.5c3.1 3.1 4.7 6.9 4.7 11.5S19.1 24.4 16 27.5C12.9 24.4 11.3 20.6 11.3 16S12.9 7.6 16 4.5Z"/></svg>
+          </span>
+          <span>UM MUNDO DE POSSIBILIDADES<br><b>COMEÇA COM UM BOM SINAL</b></span>
+        </div>
+        <div class="intro-statement" data-reveal>
+          <p class="eyebrow">MAIS DO QUE MEGAS</p>
+          <h2 id="intro-title">Uma conexão pensada para deixar a tecnologia <em>mais perto.</em></h2>
+          <p>Uma experiência digital melhor não é só velocidade. É estabilidade, cuidado nos detalhes e liberdade para fazer tudo fluir.</p>
+        </div>
+      </div>
+
+      <div class="feature-grid">
+        <article class="feature-card" data-reveal>
+          <div class="feature-number">01 <span> / FIBRA</span></div>
+          <div class="feature-visual visual-fiber" aria-hidden="true"><span class="fiber-ring"></span><span class="fiber-point"></span><span class="fiber-trail"></span></div>
+          <h3>Fibra até você</h3>
+          <p>Uma infraestrutura pensada para levar a conexão até dentro da sua casa.</p>
+          <span class="feature-arrow" aria-hidden="true">↗</span>
+        </article>
+        <article class="feature-card feature-card-highlight" data-reveal>
+          <div class="feature-number">02 <span> / WI-FI</span></div>
+          <div class="feature-visual visual-wifi" aria-hidden="true"><span class="wifi-arc arc-a"></span><span class="wifi-arc arc-b"></span><span class="wifi-arc arc-c"></span><span class="wifi-dot"></span></div>
+          <h3>Mais possibilidades</h3>
+          <p>Vídeos, chamadas, jogos e dispositivos conectados convivendo melhor.</p>
+          <span class="feature-arrow" aria-hidden="true">↗</span>
+        </article>
+        <article class="feature-card" data-reveal>
+          <div class="feature-number">03 <span> / CUIDADO</span></div>
+          <div class="feature-visual visual-care" aria-hidden="true"><span class="care-orbit"></span><span class="care-heart">✳</span></div>
+          <h3>Feita para pessoas</h3>
+          <p>Atendimento próximo e soluções que fazem sentido para sua rotina.</p>
+          <span class="feature-arrow" aria-hidden="true">↗</span>
+        </article>
+      </div>
+      <p class="illustrative-caption">Recursos e diferenciais apresentados como conceito de marca. Não representam uma operação real.</p>
+    </section>
+
+    <section class="plans-section section-wrap" id="planos" aria-labelledby="plans-title">
+      <div class="section-heading" data-reveal>
+        <div>
+          <p class="eyebrow"><span class="eyebrow-line"></span> PLANOS ILUSTRATIVOS</p>
+          <h2 id="plans-title">O seu jeito de <em>estar conectado.</em></h2>
+        </div>
+        <p>Três exemplos de ofertas para demonstrar como os planos de um provedor podem ser apresentados com clareza.</p>
+      </div>
+
+      <div class="plans-grid">
+        <article class="plan-card" data-reveal>
+          <div class="plan-top"><span class="plan-label">PARA COMEÇAR</span><span class="plan-index">01</span></div>
+          <h3>Essencial</h3>
+          <div class="plan-speed">300<span> MEGA</span></div>
+          <p>Para navegar, estudar e aproveitar o cotidiano conectado.</p>
+          <ul><li>Fibra óptica</li><li>Wi-Fi para o dia a dia</li><li>Suporte especializado*</li></ul>
+          <a href="#cobertura" class="plan-link">Verificar disponibilidade <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="plan-card plan-card-featured" data-reveal>
+          <div class="plan-top"><span class="plan-label">ESCOLHA EM DESTAQUE</span><span class="plan-index">02</span></div>
+          <h3>Casa Conectada</h3>
+          <div class="plan-speed">500<span> MEGA</span></div>
+          <p>Para várias telas, chamadas e uma casa cheia de movimento.</p>
+          <ul><li>Fibra óptica</li><li>Experiência multi-dispositivo</li><li>Wi-Fi de nova geração*</li></ul>
+          <a href="#cobertura" class="plan-link">Verificar disponibilidade <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="plan-card" data-reveal>
+          <div class="plan-top"><span class="plan-label">ALTA PERFORMANCE</span><span class="plan-index">03</span></div>
+          <h3>Ultra</h3>
+          <div class="plan-speed">800<span> MEGA</span></div>
+          <p>Para quem exige mais da conexão em todos os momentos.</p>
+          <ul><li>Fibra óptica</li><li>Mais capacidade para a rotina</li><li>Conexão de alta velocidade*</li></ul>
+          <a href="#cobertura" class="plan-link">Verificar disponibilidade <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+      <p class="illustrative-caption">* Nomes, velocidades e características são exemplos fictícios. Sem preços, contratação ou oferta comercial ativa.</p>
+    </section>
+
+    <section class="manifesto section-wrap" aria-labelledby="manifesto-title">
+      <div class="manifesto-orb" aria-hidden="true"><span></span><i></i></div>
+      <div class="manifesto-copy" data-reveal>
+        <p class="eyebrow"><span class="eyebrow-line"></span> A PRÓXIMA IDEIA COMEÇA AQUI</p>
+        <h2 id="manifesto-title">Seu mundo não para. Sua conexão <em>acompanha.</em></h2>
+        <p>Uma boa conexão abre espaço para novas ideias, conversas e descobertas. Esse é o futuro que a Sálvia Fibra representa nesta demonstração.</p>
+        <a class="button button-primary" href="#cobertura">Explorar cobertura <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="manifesto-stamp" aria-hidden="true"><span>FIBRA</span><b>FTTH</b><small>MAIS PERTO</small></div>
+    </section>
+
+    <section class="faq-section section-wrap" id="duvidas" aria-labelledby="faq-title">
+      <div class="faq-heading" data-reveal>
+        <p class="eyebrow"><span class="eyebrow-line"></span> PERGUNTAS FREQUENTES</p>
+        <h2 id="faq-title">Tudo claro, desde <em>o começo.</em></h2>
+      </div>
+      <div class="faq-list" data-reveal>
+        <details>
+          <summary>Esta empresa e os planos existem de verdade?<span aria-hidden="true">+</span></summary>
+          <p>Não. Sálvia Fibra é uma marca fictícia criada apenas para demonstrar uma landing page. Não há serviço, equipe comercial ou contratação real.</p>
+        </details>
+        <details>
+          <summary>Como funciona a consulta de cobertura?<span aria-hidden="true">+</span></summary>
+          <p>A página compara o estado digitado com os nomes cadastrados no arquivo <code>data/estados.txt</code>. A lista pode ser editada manualmente e é consultada novamente a cada pesquisa.</p>
+        </details>
+        <details>
+          <summary>Meus dados são enviados para algum lugar?<span aria-hidden="true">+</span></summary>
+          <p>Não. A consulta funciona no próprio navegador, lendo apenas a lista pública de estados do projeto. O texto digitado não é enviado nem armazenado.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer section-wrap" id="contato">
+    <a class="brand footer-brand" href="#topo" aria-label="Sálvia Fibra — voltar ao início">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 40 40"><path d="M6 22.5c6.7-10.2 21.3-10.2 28 0M10 27.5c4.8-6.8 15.2-6.8 20 0M15 32c2.4-3.1 7.6-3.1 10 0"/><circle cx="20" cy="13" r="2.3"/></svg>
+      </span>
+      <span class="brand-word">SÁLVIA<span>FIBRA</span></span>
+    </a>
+    <div class="footer-note">
+      <span>MARCA FICTÍCIA · PROJETO DEMONSTRATIVO</span>
+      <p>Uma ideia visual de como tecnologia e conexão podem ganhar forma.</p>
+    </div>
+    <div class="footer-bottom">
+      <span>Demonstração de landing page feita por Miguel alves</span>
+      <a href="#topo">Voltar ao topo ↑</a>
+    </div>
+  </footer>
+</body>
+</html>

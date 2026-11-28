@@ -1,0 +1,4 @@
+# Um estado por linha. A comparação ignora maiúsculas, minúsculas e acentos.
+Pernambuco
+São Paulo
+Mato Grosso do Sul
